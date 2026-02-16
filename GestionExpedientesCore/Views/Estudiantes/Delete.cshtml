@@ -1,0 +1,18 @@
+﻿@model GestionExpedientesCore.Models.Estudiante
+
+<h2>Eliminar Estudiante</h2>
+
+<h4>¿Estás seguro que deseas eliminar este registro?</h4>
+
+<div>
+    <p><strong>Nombre:</strong> @Model.Nombre</p>
+    <p><strong>Edad:</strong> @Model.Edad</p>
+    <p><strong>Carrera:</strong> @Model.Carrera</p>
+    <p><strong>Matrícula:</strong> @Model.Matricula</p>
+</div>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
